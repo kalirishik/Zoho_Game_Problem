@@ -88,3 +88,31 @@ public class TicTacToe_Game {
         return diag1 || diag2;
     }
 }
+
+//Output:
+//
+//Enter the size of the Board (nxn):3
+//        - - -
+//        - - -
+//        - - -
+//        Player X, Enter your Move (Row & Column): 0 0
+//        X - -
+//        - - -
+//        - - -
+//        Player O, Enter your Move (Row & Column): 0 1
+//        X O -
+//        - - -
+//        - - -
+//        Player X, Enter your Move (Row & Column): 1 1
+//        X O -
+//        - X -
+//        - - -
+//        Player O, Enter your Move (Row & Column): 0 2
+//        X O O
+//        - X -
+//        - - -
+//        Player X, Enter your Move (Row & Column): 2 2
+//        X O O
+//        - X -
+//        - - X
+//Player X Wins!
